@@ -13,6 +13,14 @@ O instalador não tem assinatura digital da Microsoft, por isso o Windows pode m
 
 Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, o botão **Atualizar**, no fundo da janela, fica destacado. Também podes carregar nele para procurar uma versão nova. Cada atualização é assinada e só é instalada se a assinatura for válida.
 
+## Motor Larp
+
+Se usares o [Larp](https://github.com/larp-more-better/larp-more-better), o Vilocity procura as versões novas, descarrega-as da página oficial e pergunta antes de instalar. Os mods, as definições e as gravações são mantidos. Podes desligar a procura em **Ferramentas**.
+
+## Desinstalar
+
+No Windows, abre **Definições > Aplicações instaladas**, procura **Vilocity** e escolhe **Desinstalar**. O jogo, os mods e as definições do jogo ficam como estão.
+
 ## Jogar online
 
 O botão **ZEXM** abre o [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros para servidores online. Se ainda não o tiveres, o Vilocity descarrega e abre o instalador oficial. Precisas de uma conta gratuita e da tua própria cópia do jogo.
