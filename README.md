@@ -34,7 +34,7 @@ No Windows, abre **Definições > Aplicações instaladas**, procura **Vilocity*
 
 ## Jogar online
 
-O botão **ZEXM** abre o [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros para servidores online. Se ainda não o tiveres, o Vilocity descarrega e abre o instalador oficial. Precisas de uma conta gratuita e da tua própria cópia do jogo.
+O botão **ZEXM** mostra os servidores online do [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros, sem o abrir: jogadores, idioma, tipo e apresentação, com pesquisa e filtros. Para jogares, **Entrar no servidor** abre o ZexM. Se ainda não o tiveres, o Vilocity descarrega e abre o instalador oficial. Precisas de uma conta gratuita e da tua própria cópia do jogo.
 
 ## O que não inclui
 
