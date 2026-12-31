@@ -15,7 +15,7 @@ Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, o botão *
 
 ## Jogar online
 
-O botão **ZEXM** abre o [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros para servidores online. É instalado à parte e precisa de uma conta gratuita e da tua própria cópia do jogo.
+O botão **ZEXM** abre o [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros para servidores online. Se ainda não o tiveres, o Vilocity descarrega e abre o instalador oficial. Precisas de uma conta gratuita e da tua própria cópia do jogo.
 
 ## O que não inclui
 
