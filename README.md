@@ -24,9 +24,15 @@ Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, o botão **
 
 Se usares o [Larp](https://github.com/larp-more-better/larp-more-better), o Imperio procura as versões novas, descarrega-as da página oficial e pergunta antes de instalar. Os mods, as definições e as gravações são mantidos. Podes desligar a procura em **Sistema**.
 
+## Motor Belcost 5.0.0
+
+Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo com ele sem passar pelo Belcost Hub. Escolhe-o em **Arranque > Motor > Mudar**. Os saves, as definições e os shaders são os mesmos. Durante o jogo, **F10** abre as definições do Belcost e **F9** o desempenho.
+
+O Imperio não inclui o Belcost nem o seu código de ativação.
+
 ## Saves de outros motores
 
-Em **Arranque > Saves de outros motores** podes continuar no Larp um save feito no Vodka, no ZexM ou noutro motor que uses neste PC. O save que lá estava fica guardado e podes repô-lo no mesmo menu. As pastas dos outros motores não são alteradas. Um save de outra versão do jogo pode não abrir.
+Em **Arranque > Saves de outros motores** podes continuar no Larp ou no Belcost um save feito no Vodka, no ZexM ou noutro motor que uses neste PC. O save que lá estava fica guardado e podes repô-lo no mesmo menu. As pastas dos outros motores não são alteradas. Um save de outra versão do jogo pode não abrir.
 
 ## Teclas durante o jogo
 
