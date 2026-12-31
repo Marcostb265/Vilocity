@@ -17,6 +17,12 @@ Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, o botão *
 
 Se usares o [Larp](https://github.com/larp-more-better/larp-more-better), o Vilocity procura as versões novas, descarrega-as da página oficial e pergunta antes de instalar. Os mods, as definições e as gravações são mantidos. Podes desligar a procura em **Sistema**.
 
+## Teclas durante o jogo
+
+**F9** mostra o monitor de desempenho: FPS, placa gráfica, processador e memória. Carrega outra vez para a versão compacta e outra para fechar.
+
+**F10** abre as definições rápidas e os perfis. Carrega em Guardar; as alterações entram no próximo arranque do jogo.
+
 ## Desinstalar
 
 No Windows, abre **Definições > Aplicações instaladas**, procura **Vilocity** e escolhe **Desinstalar**. O jogo, os mods e as definições do jogo ficam como estão.
