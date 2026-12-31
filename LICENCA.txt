@@ -1,0 +1,30 @@
+﻿LICENÇA DE UTILIZAÇÃO DO IMPERIO
+
+Copyright (C) 2026 André Dias. Todos os direitos reservados.
+
+1. O que está abrangido
+Esta licença aplica-se ao programa Imperio: a aplicação, o instalador, o aspeto e os textos.
+Não se aplica aos componentes de outros autores, que têm licenças próprias (ponto 4).
+
+2. O que podes fazer
+Podes instalar e usar o Imperio gratuitamente, para uso pessoal, nos computadores que quiseres.
+Podes partilhar o instalador original, sem o alterar e sem cobrar por ele, indicando André Dias como criador.
+
+3. O que precisa de autorização
+Precisas de autorização escrita de André Dias para vender o Imperio, publicar versões modificadas,
+usar o nome ou o logótipo Imperio noutro produto ou apresentar o programa como teu.
+
+4. Componentes de outros autores
+O Motor Imperio é um programa separado, com a licença GPL-3.0-or-later. É uma versão modificada do
+Larp More Better, com alterações de André Dias. O código e os créditos estão em
+https://github.com/Marcostb265/Imperio-Motor. Nada nesta licença limita os direitos que a GPL te dá sobre o motor.
+Os outros motores, jogos, marcas e bibliotecas pertencem aos respetivos donos.
+
+5. Jogo
+O Imperio não inclui o jogo. Tens de ter a tua própria cópia. É um projeto independente, sem ligação
+à Rockstar Games nem à Take-Two Interactive.
+
+6. Sem garantia
+O Imperio é fornecido tal como está, sem garantias de qualquer tipo. Na medida permitida pela lei,
+André Dias não responde por danos resultantes do uso do programa. Os direitos que a lei dá aos
+consumidores mantêm-se.

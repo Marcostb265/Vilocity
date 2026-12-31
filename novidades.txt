@@ -1,3 +1,3 @@
-﻿3.31.0 | 31/12/2026
-Motor Imperio | Descarrega-o em Arranque > Motor > Mudar. O Larp fica como reserva.
-Ecrã de carregamento | Com o Motor Imperio, faz parte do jogo.
+﻿4.0.0 | 31/12/2026
+Motor Imperio completo | O Imperio já não precisa do Larp instalado.
+Licenças | O Imperio tem licença própria, de André Dias.
