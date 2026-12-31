@@ -13,6 +13,10 @@ O instalador não tem assinatura digital da Microsoft, por isso o Windows pode m
 
 Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, aparece o botão **Atualizar** no ecrã inicial. Também podes usar **Ferramentas > Verificar agora**. Cada atualização é assinada e só é instalada se a assinatura for válida.
 
+## Jogar online
+
+O botão **ZEXM** abre o [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros para servidores online. É instalado à parte e precisa de uma conta gratuita e da tua própria cópia do jogo.
+
 ## O que não inclui
 
 O Vilocity não inclui jogos, motores nem ficheiros de jogo. É um projeto independente, sem ligação à Rockstar Games nem à Take-Two Interactive.
