@@ -4,10 +4,15 @@ Launcher em português para Windows 10 e 11 (64 bits).
 
 ## Instalar
 
-1. Descarrega [Vilocity-Setup.exe](https://github.com/Marcostb265/Vilocity/raw/main/Vilocity-Setup.exe).
-2. Abre o ficheiro e escolhe **Instalar**. O Vilocity fica em `C:\workspace\Vilocity`.
+1. Descarrega o **Vilocity-Setup.exe** da [versão mais recente](https://github.com/Marcostb265/Vilocity/releases/latest) e abre-o. O Windows pode mostrar um aviso, porque o instalador não tem uma assinatura digital reconhecida.
+2. Segue os quatro passos. O instalador explica o que precisas e onde fica o programa.
+3. Abre o Vilocity. O **tour guiado** começa sozinho e mostra cada botão.
 
-O instalador não tem assinatura digital da Microsoft, por isso o Windows pode mostrar um aviso.
+## Primeiros passos
+
+- **Com o GTA VI e o Larp More Better:** põe o Larp em `C:\workspace\Vilocity` e prepara o jogo no launcher dele. Depois abre o Vilocity, escolhe o perfil gráfico que diz **Sugerido** e carrega em **Jogar**.
+- **Com outro jogo:** carrega em **Escolher** e indica o ficheiro `.exe`. O botão passa a dizer **Jogar**.
+- **Repetir o tour:** Sistema > Ver tour.
 
 ## Atualizar
 
