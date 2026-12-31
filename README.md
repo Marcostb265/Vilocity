@@ -15,7 +15,7 @@ Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, o botão *
 
 ## Motor Larp
 
-Se usares o [Larp](https://github.com/larp-more-better/larp-more-better), o Vilocity procura as versões novas, descarrega-as da página oficial e pergunta antes de instalar. Os mods, as definições e as gravações são mantidos. Podes desligar a procura em **Ferramentas**.
+Se usares o [Larp](https://github.com/larp-more-better/larp-more-better), o Vilocity procura as versões novas, descarrega-as da página oficial e pergunta antes de instalar. Os mods, as definições e as gravações são mantidos. Podes desligar a procura em **Sistema**.
 
 ## Desinstalar
 
