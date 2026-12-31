@@ -10,7 +10,7 @@ Launcher em português para Windows 10 e 11 (64 bits).
 
 ## Primeiros passos
 
-- **Com o GTA VI e o Larp More Better:** põe o Larp em `C:\workspace\Vilocity` e prepara o jogo no launcher dele. Depois abre o Vilocity, escolhe o perfil gráfico que diz **Sugerido** e carrega em **Jogar**.
+- **Com o GTA VI e o Larp More Better:** abre **Preparar o jogo**. O Vilocity instala o Larp da página oficial, procura os ficheiros da tua cópia do jogo e diz-te o que falta. No fim, escolhe o perfil gráfico que diz **Sugerido** e carrega em **Jogar**.
 - **Com outro jogo:** carrega em **Escolher** e indica o ficheiro `.exe`. O botão passa a dizer **Jogar**.
 - **Repetir o tour:** Sistema > Ver tour.
 
