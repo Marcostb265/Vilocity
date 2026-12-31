@@ -34,3 +34,7 @@ O botão **ZEXM** abre o [ZexM](https://getzexm.com/pt-pt/), uma plataforma de t
 ## O que não inclui
 
 O Vilocity não inclui jogos, motores nem ficheiros de jogo. É um projeto independente, sem ligação à Rockstar Games nem à Take-Two Interactive.
+
+## Criador
+
+Vilocity foi criado por **André Dias**.
