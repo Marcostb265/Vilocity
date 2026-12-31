@@ -1,3 +1,3 @@
-﻿3.29.1 | 31/12/2026
-Correção no carregamento | O ecrã do Imperio já não fica por cima do jogo.
-Aviso de atualização | O Imperio avisa quando há uma versão nova.
+﻿3.31.0 | 31/12/2026
+Motor Imperio | Descarrega-o em Arranque > Motor > Mudar. O Larp fica como reserva.
+Ecrã de carregamento | Com o Motor Imperio, faz parte do jogo.

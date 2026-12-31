@@ -24,6 +24,12 @@ Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, aparece um 
 
 Se usares o [Larp](https://github.com/larp-more-better/larp-more-better), o Imperio procura as versões novas, descarrega-as da página oficial e pergunta antes de instalar. Os mods, as definições e as gravações são mantidos. Podes desligar a procura em **Sistema**.
 
+## Motor Imperio
+
+É uma versão modificada do Larp 0.9.1, com um ecrã de carregamento próprio. Em **Arranque > Motor > Mudar**, carrega em **Descarregar**: o Imperio vai buscá-lo à [página do projeto](https://github.com/Marcostb265/Imperio-Motor), confirma-o e passa a usá-lo. O Larp tem de estar instalado e podes voltar a ele no mesmo menu.
+
+Quando atualizares o Larp, o jogo volta a abrir com ele até haver um Motor Imperio para essa versão. O código e os créditos dos autores originais estão na página do projeto (licença GPL-3.0).
+
 ## Motor Belcost 5.0.0
 
 Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo com ele sem passar pelo Belcost Hub. Escolhe-o em **Arranque > Motor > Mudar**. Os saves, as definições e os shaders são os mesmos. Durante o jogo, **F10** abre as definições do Belcost e **F9** o desempenho.
