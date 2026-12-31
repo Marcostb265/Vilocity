@@ -7,12 +7,12 @@ O Imperio chamava-se **Vilocity** até à versão 3.21.0. É o mesmo programa: q
 ## Instalar
 
 1. Descarrega o **Imperio-Setup.exe** da [versão mais recente](https://github.com/Marcostb265/Vilocity/releases/latest) e abre-o. O Windows pode mostrar um aviso, porque o instalador não tem uma assinatura digital reconhecida.
-2. Segue os quatro passos. O instalador explica o que precisas e onde fica o programa.
+2. Segue os quatro passos. O instalador explica o que precisas e deixa-te escolher o disco. Também descarrega e instala o Motor Imperio (cerca de 225 MB), se deixares essa opção marcada.
 3. Abre o Imperio. O **tour guiado** começa sozinho e mostra cada botão.
 
 ## Primeiros passos
 
-- **Com o GTA VI:** abre **Preparar o jogo**. O Imperio instala o Motor Imperio, procura os ficheiros da tua cópia do jogo e diz-te o que falta. No fim, escolhe o perfil gráfico que diz **Sugerido** e carrega em **Jogar**.
+- **Com o GTA VI:** abre **Preparar o jogo**. O Imperio instala o Motor Imperio, se ainda faltar, procura os ficheiros da tua cópia do jogo e diz-te o que falta. No fim, escolhe o perfil gráfico que diz **Sugerido** e carrega em **Jogar**.
 - **Com outro jogo:** carrega em **Escolher** e indica o ficheiro `.exe`. O botão passa a dizer **Jogar**.
 - **Repetir o tour:** Sistema > Ver tour.
 

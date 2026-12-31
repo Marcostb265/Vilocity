@@ -1,3 +1,4 @@
-﻿4.0.0 | 31/12/2026
-Motor Imperio completo | O Imperio já não precisa do Larp instalado.
-Licenças | O Imperio tem licença própria, de André Dias.
+﻿4.1.0 | 31/12/2026
+Instalação | Escolhes o disco e o motor é instalado por ti.
+Menus do jogo | F9 e F10 com o visual do Imperio, em português.
+Correção | Resolvido o erro "Falta a opção game_dir".
