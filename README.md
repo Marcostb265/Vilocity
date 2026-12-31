@@ -30,6 +30,10 @@ Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo 
 
 O Imperio não inclui o Belcost nem o seu código de ativação.
 
+## Ecrã de carregamento
+
+Enquanto o Larp carrega os efeitos gráficos, o Imperio mostra o progresso com o seu visual, a percentagem e o tempo que falta. O motor não é alterado. Podes desativá-lo em **Sistema > Ecrã de carregamento do Imperio**. Com o Belcost continua a aparecer o ecrã do próprio motor.
+
 ## Reparar e reportar erros
 
 Em **Sistema > Reparar e reportar erros**, o Imperio encontra ficheiros do Larp em falta ou estragados e repõe só esses, a partir do pacote oficial da mesma versão. Os ficheiros antigos ficam guardados. Os ficheiros do jogo não são descarregados.
