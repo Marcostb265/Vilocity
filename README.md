@@ -11,7 +11,7 @@ O instalador não tem assinatura digital da Microsoft, por isso o Windows pode m
 
 ## Atualizar
 
-Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, aparece o botão **Atualizar** no ecrã inicial. Também podes usar **Ferramentas > Verificar agora**. Cada atualização é assinada e só é instalada se a assinatura for válida.
+Ao abrir, o Vilocity verifica se há uma versão nova. Quando houver, o botão **Atualizar**, no fundo da janela, fica destacado. Também podes carregar nele para procurar uma versão nova. Cada atualização é assinada e só é instalada se a assinatura for válida.
 
 ## Jogar online
 
