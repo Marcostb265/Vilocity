@@ -1,0 +1,3 @@
+﻿3.29.0 | 31/12/2026
+Aviso de atualização | O Imperio avisa quando há uma versão nova.
+Ecrã de carregamento novo | O Larp carrega com o visual do Imperio.

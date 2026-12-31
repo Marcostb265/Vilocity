@@ -18,7 +18,7 @@ O Imperio chamava-se **Vilocity** até à versão 3.21.0. É o mesmo programa: q
 
 ## Atualizar
 
-Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, o botão **Atualizar**, no fundo da janela, fica destacado. Também podes carregar nele para procurar uma versão nova. Cada atualização é assinada e só é instalada se a assinatura for válida.
+Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, aparece um aviso no ecrã inicial com o botão **Atualizar**. Enquanto está aberto, volta a verificar de 30 em 30 minutos. Também podes carregar em **Atualizar**, no fundo da janela, para procurar uma versão nova. Cada atualização é assinada e só é instalada se a assinatura for válida.
 
 ## Motor Larp
 
