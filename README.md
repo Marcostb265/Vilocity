@@ -30,6 +30,16 @@ Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo 
 
 O Imperio não inclui o Belcost nem o seu código de ativação.
 
+## Reparar e reportar erros
+
+Em **Sistema > Reparar e reportar erros**, o Imperio encontra ficheiros do Larp em falta ou estragados e repõe só esses, a partir do pacote oficial da mesma versão. Os ficheiros antigos ficam guardados. Os ficheiros do jogo não são descarregados.
+
+Se o problema continuar, carrega em **Reportar erro**. Vês o relatório completo antes de o enviar, e o teu nome, as pastas pessoais e os emails são retirados. Também podes escrever em [Issues](https://github.com/Marcostb265/Vilocity/issues).
+
+## Registo de atividade
+
+Em **Sistema > Registo de atividade** vês quando jogaste, com que motor, quanto tempo e se o jogo fechou com erro. O histórico fica só no teu PC, não é enviado para lado nenhum e podes apagá-lo quando quiseres.
+
 ## Saves de outros motores
 
 Em **Arranque > Saves de outros motores** podes continuar no Larp ou no Belcost um save feito no Vodka, no ZexM ou noutro motor que uses neste PC. O save que lá estava fica guardado e podes repô-lo no mesmo menu. As pastas dos outros motores não são alteradas. Um save de outra versão do jogo pode não abrir.
