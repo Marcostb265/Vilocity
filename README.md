@@ -16,41 +16,45 @@ O Imperio chamava-se **Vilocity** até à versão 3.21.0. É o mesmo programa: q
 - **Com outro jogo:** carrega em **Escolher** e indica o ficheiro `.exe`. O botão passa a dizer **Jogar**.
 - **Repetir o tour:** Sistema > Ver tour.
 
+## Menus
+
+A barra de baixo tem sete botões: **Início**, **Gráficos**, **Jogo**, **Mods e saves**, **Online**, **Motor** e **Sistema**. Dentro de cada um, os botões do topo mudam de página.
+
 ## Atualizar
 
-Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, aparece um aviso no ecrã inicial com o botão **Atualizar**. Enquanto está aberto, volta a verificar de 30 em 30 minutos. Também podes carregar em **Atualizar**, no fundo da janela, para procurar uma versão nova. Cada atualização é assinada e só é instalada se a assinatura for válida.
+Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, aparece um aviso no ecrã inicial com o botão **Atualizar**. Enquanto está aberto, volta a verificar de 30 em 30 minutos. Também podes carregar em **Atualizar**, no topo da janela, para procurar uma versão nova. Cada atualização é assinada e só é instalada se a assinatura for válida.
 
 ## Motor Imperio
 
-É o motor que abre o GTA VI. O Imperio instala-o, procura versões novas e repara-o, sempre a partir da [página do Motor Imperio](https://github.com/Marcostb265/Imperio-Motor). Não precisas de instalar o Larp. Os mods, as definições e as gravações são mantidos. Podes desligar a procura automática em **Sistema**.
+É o motor que abre o GTA VI. O Imperio instala-o, procura versões novas e repara-o, sempre a partir da [página do Motor Imperio](https://github.com/Marcostb265/Imperio-Motor). Não precisas de instalar o Larp. Os mods, as definições e as gravações são mantidos. Podes desligar a procura automática em **Motor > Versão e arranque**.
 
-Se já tens o Larp original, o jogo continua a abrir como antes. Para mudares, abre **Arranque > Motor > Mudar** e carrega em **Mudar**, ao lado de **Motor Imperio completo**. Depois é preciso preparar o jogo outra vez. As texturas já preparadas são aproveitadas.
+Se já tens o Larp original, o jogo continua a abrir como antes. Para mudares, abre **Motor > Escolher** e carrega em **Mudar**, ao lado de **Motor Imperio completo**. Depois é preciso preparar o jogo outra vez. As texturas já preparadas são aproveitadas.
 
 O Motor Imperio é uma versão modificada do Larp More Better, com alterações de André Dias e licença GPL-3.0. Os autores originais estão nos [créditos](https://github.com/Marcostb265/Imperio-Motor/blob/main/CREDITS.md).
 
 ## Motor Belcost 5.0.0
 
-Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo com ele sem passar pelo Belcost Hub. Escolhe-o em **Arranque > Motor > Mudar**. Os saves, as definições e os shaders são os mesmos. Durante o jogo, **F10** abre as definições do Belcost e **F9** o desempenho.
+Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo com ele sem passar pelo Belcost Hub. Escolhe-o em **Motor > Escolher**. Os saves, as definições e os shaders são os mesmos. Durante o jogo, **F10** abre as definições do Belcost e **F9** o desempenho.
 
 O Imperio não inclui o Belcost nem o seu código de ativação.
 
 ## Ecrã de carregamento
 
-Enquanto o motor carrega os efeitos gráficos, vês o progresso com o visual do Imperio, a percentagem e o tempo que falta. Podes desativá-lo em **Sistema > Ecrã de carregamento do Imperio**. Com o Belcost continua a aparecer o ecrã do próprio motor.
+Enquanto o motor carrega os efeitos gráficos, vês o progresso com o visual do Imperio, a percentagem e o tempo que falta. Podes desativá-lo em **Motor > Versão e arranque**. Com o Belcost continua a aparecer o ecrã do próprio motor.
 
 ## Reparar e reportar erros
 
-Em **Sistema > Reparar e reportar erros**, o Imperio encontra ficheiros do motor em falta ou estragados e repõe só esses, a partir do pacote oficial da mesma versão. Os ficheiros antigos ficam guardados. Os ficheiros do jogo não são descarregados.
+Em **Motor > Reparar e reportar**, o Imperio encontra ficheiros do motor em falta ou estragados e repõe só esses, a partir do pacote oficial da mesma versão. Os ficheiros antigos ficam guardados. Os ficheiros do jogo não são descarregados.
 
 Se o problema continuar, carrega em **Reportar erro**. Vês o relatório completo antes de o enviar, e o teu nome, as pastas pessoais e os emails são retirados. Também podes escrever em [Issues](https://github.com/Marcostb265/Vilocity/issues).
 
 ## Registo de atividade
 
-Em **Sistema > Registo de atividade** vês quando jogaste, com que motor, quanto tempo e se o jogo fechou com erro. O histórico fica só no teu PC, não é enviado para lado nenhum e podes apagá-lo quando quiseres.
+Em **Sistema > Atividade** vês quando jogaste, com que motor, quanto tempo e se o jogo fechou com erro. O histórico fica só no teu PC, não é enviado para lado nenhum e podes apagá-lo quando quiseres.
 
 ## Saves de outros motores
 
-Em **Arranque > Saves de outros motores** podes continuar no Motor Imperio ou no Belcost um save feito no Vodka, no ZexM ou noutro motor que uses neste PC. O save que lá estava fica guardado e podes repô-lo no mesmo menu. As pastas dos outros motores não são alteradas. Um save de outra versão do jogo pode não abrir.
+Em **Mods e saves > Saves** podes continuar no Motor Imperio ou no Belcost um save feito no Vodka, no ZexM ou noutro motor que uses neste PC. O save que lá estava fica guardado e podes repô-lo no mesmo menu. As pastas dos outros motores não são alteradas. Um save de outra versão do jogo pode não abrir.
 
 ## Teclas durante o jogo
 
@@ -64,7 +68,7 @@ No Windows, abre **Definições > Aplicações instaladas**, procura **Imperio**
 
 ## Jogar online
 
-O botão **ZEXM** mostra os servidores online do [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros, sem o abrir: jogadores, idioma, tipo e apresentação, com pesquisa e filtros. Para jogares, **Entrar no servidor** abre o ZexM. Se ainda não o tiveres, o Imperio descarrega e abre o instalador oficial. Precisas de uma conta gratuita e da tua própria cópia do jogo.
+O botão **Online** mostra os servidores online do [ZexM](https://getzexm.com/pt-pt/), uma plataforma de terceiros, sem o abrir: jogadores, idioma, tipo e apresentação, com pesquisa e filtros. Para jogares, **Entrar no servidor** abre o ZexM. Se ainda não o tiveres, o Imperio descarrega e abre o instalador oficial. Precisas de uma conta gratuita e da tua própria cópia do jogo.
 
 ## O que não inclui
 

@@ -1,2 +1,4 @@
-﻿4.1.1 | 01/01/2027
-Atualizar o motor | Já não falha quando um ficheiro está preso pelo antivírus.
+﻿4.2.0 | 01/01/2027
+Nova cara | O Imperio tem um ecrã inicial com cartões e menus novos.
+Menus arrumados | Mods, saves, online e motor têm agora o seu próprio botão.
+Interruptores | Ligas e desligas cada opção com um clique.
