@@ -43,11 +43,13 @@ jobs:
           }
           my $icon = "$raw/$repo/main/.github/icone.png";
           my $page = "https://github.com/$repo/releases/tag/$tag";
+          # Sala links-oficiais-instalação do Discord IMPERIO OFICIAL.
+          my $room = "https://discord.com/channels/1588714594078167143/1588715889543614464";
           print JSON::PP->new->utf8->canonical->encode({
             username => 'Imperio', avatar_url => $icon, allowed_mentions => { parse => [] },
             embeds => [{
               title => "Imperio $v já disponível", url => $page, color => 0xFF5C93,
-              description => "Saiu uma versão nova do launcher. Abre o Imperio e carrega em **ATUALIZAR**.\n\nAinda não o tens? [Descarrega aqui]($page).",
+              description => "Saiu uma versão nova do launcher. Abre o Imperio e carrega em **ATUALIZAR**.\n\nAinda não o tens? [Descarrega aqui]($room).",
               fields => \@f, thumbnail => { url => $icon }, footer => { text => 'Imperio, por André Dias' },
             }],
           });
