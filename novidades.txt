@@ -1,4 +1,4 @@
-﻿4.6.0 | 02/01/2027
-Atualizar o motor | O aviso aparece aqui, com um botão para instalar.
-Só Motor Imperio | O Larp original deixou de ser uma escolha.
-Procura sozinho | Vê se há versões novas de 30 em 30 minutos.
+﻿4.7.0 | 02/01/2027
+MotorImperio.exe | O jogo preparado passa a ter o nome do Imperio.
+Placa NVIDIA | O Imperio avisa se faltar a memória reservada para o jogo.
+Arranque | Se faltar preparar o jogo, aparece o botão PREPARAR.
