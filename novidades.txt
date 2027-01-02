@@ -1,4 +1,4 @@
-﻿4.5.0 | 02/01/2027
-Fluidez máxima | Perfil novo com meta de 150 FPS no ecrã, para placas RTX.
-F9 e F10 novos | Menus arrumados, com o peso de cada opção nos FPS.
-FPS reais | O F9 mostra os FPS no ecrã e, ao lado, os do jogo.
+﻿4.5.1 | 02/01/2027
+Botão Reparar | Está na barra de baixo, ao lado do Sistema.
+Versão do motor | Aparece em cima, junto à versão do Imperio.
+Fluidez máxima | Perfil com meta de 150 FPS no ecrã, para placas RTX.

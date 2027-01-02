@@ -18,7 +18,7 @@ O Imperio chamava-se **Vilocity** até à versão 3.21.0. É o mesmo programa: q
 
 ## Menus
 
-A barra de baixo tem sete botões: **Início**, **Gráficos**, **Jogo**, **Mods e saves**, **Online**, **Motor** e **Sistema**. Dentro de cada um, os botões do topo mudam de página.
+A barra de baixo tem oito botões: **Início**, **Gráficos**, **Jogo**, **Mods e saves**, **Online**, **Motor**, **Reparar** e **Sistema**. Dentro de cada um, os botões do topo mudam de página.
 
 ## Atualizar
 
@@ -48,7 +48,7 @@ Enquanto o motor carrega os efeitos gráficos, vês o progresso com o visual do 
 
 ## Reparar e reportar erros
 
-Em **Motor > Reparar e reportar**, o Imperio encontra ficheiros do motor em falta ou estragados e repõe só esses, a partir do pacote oficial da mesma versão. Os ficheiros antigos ficam guardados. Os ficheiros do jogo não são descarregados.
+Em **Reparar**, na barra de baixo, o Imperio encontra ficheiros do motor em falta ou estragados e repõe só esses, a partir do pacote oficial da mesma versão. Os ficheiros antigos ficam guardados. Os ficheiros do jogo não são descarregados.
 
 Se o problema continuar, carrega em **Reportar erro**. Vês o relatório completo antes de o enviar, e o teu nome, as pastas pessoais e os emails são retirados. Também podes escrever em [Issues](https://github.com/Marcostb265/Vilocity/issues).
 
