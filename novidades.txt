@@ -1,4 +1,4 @@
-﻿4.3.0 | 02/01/2027
+﻿4.3.1 | 02/01/2027
+Escolher o motor | Já podes escolher o Motor Imperio antes de preparares o jogo.
 Preparar no Imperio | O jogo prepara-se aqui, sem abrir outro programa.
 Perfis e resoluções | 11 perfis novos para RTX, Radeon e Arc. Resoluções até 4K.
-Correções | A geração de fotogramas desliga mesmo. As placas AMD usam FSR.
