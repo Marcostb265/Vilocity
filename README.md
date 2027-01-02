@@ -26,9 +26,9 @@ Ao abrir, o Imperio verifica se há uma versão nova. Quando houver, aparece um 
 
 ## Motor Imperio
 
-É o motor que abre o GTA VI. O Imperio instala-o, procura versões novas e repara-o, sempre a partir da [página do Motor Imperio](https://github.com/Marcostb265/Imperio-Motor). Não precisas de instalar o Larp. Os mods, as definições e as gravações são mantidos. Podes desligar a procura automática em **Motor > Versão e arranque**.
+É o motor que abre o GTA VI. O Imperio instala-o, procura versões novas e repara-o, sempre a partir da [página do Motor Imperio](https://github.com/Marcostb265/Imperio-Motor). Quando há uma versão nova, aparece um aviso no início com o botão **Atualizar**. Os mods, as definições e as gravações são mantidos. Podes desligar a procura automática em **Motor > Versão e arranque**.
 
-Se já tens o Larp original, o jogo continua a abrir como antes. Para mudares, abre **Motor > Escolher** e carrega em **Mudar**, ao lado de **Motor Imperio completo**. Depois é preciso preparar o jogo outra vez. As texturas já preparadas são aproveitadas.
+Se vens de um motor antigo, o jogo continua a abrir como antes e o início mostra um aviso para mudares. Carrega em **Instalar**. Depois é preciso preparar o jogo outra vez. As texturas já preparadas são aproveitadas.
 
 O Motor Imperio é uma versão modificada do Larp More Better, com alterações de André Dias e licença GPL-3.0. Os autores originais estão nos [créditos](https://github.com/Marcostb265/Imperio-Motor/blob/main/CREDITS.md).
 
