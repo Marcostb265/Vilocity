@@ -1,4 +1,4 @@
-﻿4.7.0 | 02/01/2027
-MotorImperio.exe | O jogo preparado passa a ter o nome do Imperio.
-Placa NVIDIA | O Imperio avisa se faltar a memória reservada para o jogo.
-Arranque | Se faltar preparar o jogo, aparece o botão PREPARAR.
+﻿4.8.0 | 02/01/2027
+Arranque próprio | O Imperio abre o jogo sozinho, sem passar por outro programa.
+Mais seguro | Antes de abrir, confirma o jogo, o motor e as texturas.
+Reserva | Em Motor, Versão e arranque, podes voltar ao arranque antigo.
