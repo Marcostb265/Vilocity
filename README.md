@@ -62,9 +62,11 @@ Em **Mods e saves > Saves** podes continuar no Motor Imperio ou no Belcost um sa
 
 ## Teclas durante o jogo
 
-**F9** mostra o monitor de desempenho: FPS, placa gráfica, processador e memória. Carrega outra vez para a versão compacta e outra para fechar.
+**F9** mostra o monitor de desempenho: FPS no ecrã e FPS reais, placa gráfica, processador e memória. Carrega outra vez para a versão compacta e outra para fechar.
 
 **F10** abre as definições rápidas e os perfis. Carrega em Aplicar e a mudança entra logo, com o jogo aberto. As opções com a marca "ao reiniciar" entram quando o jogo voltar a abrir.
+
+**Fluidez máxima** (só placas RTX): perfil com uma meta de 150 FPS no ecrã. O motor cria os fotogramas que faltam. Os comandos respondem aos FPS reais, e a imagem pode ter pequenos defeitos em movimento.
 
 ## Desinstalar
 

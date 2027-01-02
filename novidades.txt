@@ -1,4 +1,4 @@
-﻿4.4.0 | 02/01/2027
-F10 ao vivo | Carrega em APLICAR e a mudança entra logo, com o jogo aberto.
-Mais FPS | Perfil novo com as opções que dão mesmo mais FPS.
-Peso no jogo | Distância, detalhe ao longe, sombras, reflexos e água no F10.
+﻿4.5.0 | 02/01/2027
+Fluidez máxima | Perfil novo com meta de 150 FPS no ecrã, para placas RTX.
+F9 e F10 novos | Menus arrumados, com o peso de cada opção nos FPS.
+FPS reais | O F9 mostra os FPS no ecrã e, ao lado, os do jogo.
