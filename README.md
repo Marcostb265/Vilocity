@@ -36,6 +36,10 @@ O Motor Imperio é uma versão modificada do Larp More Better, com alterações 
 
 Se já tens o Belcost 5.0.0 instalado e ativado neste PC, o Imperio abre o jogo com ele sem passar pelo Belcost Hub. Escolhe-o em **Motor > Escolher**. Os saves, as definições e os shaders são os mesmos. Durante o jogo, **F10** abre as definições do Belcost e **F9** o desempenho.
 
+**Perfis por placa:** há perfis para NVIDIA RTX, AMD Radeon e Intel Arc (experimental), por memória da placa. O Imperio deteta a tua e marca o **Sugerido**. Só a RTX 4060 foi testada pelo autor.
+
+**Resolução:** em **Jogo > Ecrã e FPS**, de 1280 × 720 até 5120 × 2160.
+
 O Imperio não inclui o Belcost nem o seu código de ativação.
 
 ## Ecrã de carregamento

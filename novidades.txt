@@ -1,4 +1,4 @@
-﻿4.2.0 | 01/01/2027
-Nova cara | O Imperio tem um ecrã inicial com cartões e menus novos.
-Menus arrumados | Mods, saves, online e motor têm agora o seu próprio botão.
-Interruptores | Ligas e desligas cada opção com um clique.
+﻿4.3.0 | 02/01/2027
+Preparar no Imperio | O jogo prepara-se aqui, sem abrir outro programa.
+Perfis e resoluções | 11 perfis novos para RTX, Radeon e Arc. Resoluções até 4K.
+Correções | A geração de fotogramas desliga mesmo. As placas AMD usam FSR.
