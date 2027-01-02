@@ -1,0 +1,57 @@
+# Avisa o canal do Discord quando sai uma versão nova do Imperio.
+# O endereço do webhook fica no segredo DISCORD_WEBHOOK (Settings > Secrets and variables > Actions). Nunca o escrevas aqui.
+name: Novidades no Discord
+on:
+  release:
+    types: [published]
+  # Botão "Run workflow" na página Actions: envia as novidades da versão atual.
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Enviar as novidades
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          TAG: ${{ github.event.release.tag_name }}
+          REPO: ${{ github.repository }}
+          RAW: https://raw.githubusercontent.com
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$WEBHOOK" ]; then echo "::error::Falta o segredo DISCORD_WEBHOOK."; exit 1; fi
+          if [ -z "$TAG" ]; then TAG="v$(curl -sSf --retry 3 "$RAW/$REPO/main/versao.txt")"; fi
+          if ! [[ "$TAG" =~ ^v[0-9]+(\.[0-9]+)+$ ]]; then echo "::error::Etiqueta inesperada."; exit 1; fi
+          export TAG
+          curl -sSf --retry 3 -o novidades.txt "$RAW/$REPO/$TAG/novidades.txt"
+          cat > aviso.pl <<'PERL'
+          use strict; use utf8; use JSON::PP;
+          my ($tag, $repo, $raw) = @ENV{qw(TAG REPO RAW)};
+          (my $v = $tag) =~ s/^v//;
+          open my $h, '<:encoding(UTF-8)', 'novidades.txt' or die;
+          my @l = <$h>; s/^\x{FEFF}//, s/\s+$// for @l;
+          my ($top) = split /\s*\|\s*/, shift(@l) // '';
+          my @f;
+          if (($top // '') eq $v) {
+            for (@l) {
+              my ($t, $x) = split /\s*\|\s*/, $_, 2;
+              push @f, { name => substr($t, 0, 250), value => substr($x, 0, 1000) } if defined $x && $t ne '' && $x ne '' && @f < 20;
+            }
+          }
+          my $icon = "$raw/$repo/main/.github/icone.png";
+          my $page = "https://github.com/$repo/releases/tag/$tag";
+          print JSON::PP->new->utf8->canonical->encode({
+            username => 'Imperio', avatar_url => $icon, allowed_mentions => { parse => [] },
+            embeds => [{
+              title => "Imperio $v já disponível", url => $page, color => 0xFF5C93,
+              description => "Saiu uma versão nova do launcher. Abre o Imperio e carrega em **ATUALIZAR**.\n\nAinda não o tens? [Descarrega aqui]($page).",
+              fields => \@f, thumbnail => { url => $icon }, footer => { text => 'Imperio, por André Dias' },
+            }],
+          });
+          PERL
+          perl aviso.pl > aviso.json
+          curl -sS --fail-with-body --retry 3 -o resposta.txt -H 'Content-Type: application/json' --data-binary @aviso.json "$WEBHOOK" || { echo "::error::O Discord recusou a mensagem."; head -c 500 resposta.txt; exit 1; }
+          echo "Novidades da versão ${TAG#v} enviadas."
